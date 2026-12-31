@@ -1,0 +1,19 @@
+accession	organism	length	topology	rectype	call	detectors	tir_len	terminal_protein_bits	terminus_homology_bits	terminus_homology_match	published_set
+NZ_CP041263.2	Enterococcus faecium	89846	linear	complete (NZ_CP)	linear	TERM	0	0.0	1617.0	LC495616.1	hashimoto2023_pELF_family
+NZ_CP041272.1	Enterococcus faecium	89798	linear	complete (NZ_CP)	circular_or_unresolved		0	0.0	0.0		hashimoto2023_pELF_family
+NZ_LR135271.1	Enterococcus faecium	172934	linear	complete (other INSDC)	linear	TERM	0	0.0	1587.0	AP022343.1	hashimoto2023_pELF_family
+NZ_OU016038.1	Enterococcus faecium	103363	linear	complete (other INSDC)	linear	TERM	0	0.0	1708.0	LC495616.1	hashimoto2023_pELF_family
+NZ_CP035656.1	Enterococcus faecium	81204	linear	complete (NZ_CP)	circular_or_unresolved		0	0.0	0.0		hashimoto2023_pELF_family
+NZ_LR135245.1	Enterococcus faecium	117192	linear	complete (other INSDC)	linear	TERM	0	0.0	1597.0	AP022343.1	hashimoto2023_pELF_family
+NZ_LR135490.1	Enterococcus faecium	136287	linear	complete (other INSDC)	circular_or_unresolved		0	0.0	0.0		hashimoto2023_pELF_family
+NZ_LC495616.1	Enterococcus faecium	143316	linear	WGS contig	linear	TERM	0	0.0	1804.0	LC495616.1	hashimoto2023_pELF_family
+NZ_AP026657.1	Enterococcus faecium	76985	linear	complete (other INSDC)	linear	TERM	0	0.0	1783.0	AP022343.1	hashimoto2023_pELF_family
+NZ_AP026668.1	Enterococcus faecium	76985	linear	complete (other INSDC)	linear	TERM	0	0.0	1783.0	AP022343.1	hashimoto2023_pELF_family
+NZ_CP036153.1	Enterococcus faecium	103806	linear	complete (NZ_CP)	linear	TERM	0	0.0	1623.0	AP022343.1	hashimoto2023_pELF_family
+NZ_AP026662.1	Enterococcus faecium	76985	linear	complete (other INSDC)	linear	TERM	0	0.0	1783.0	AP022343.1	hashimoto2023_pELF_family
+NZ_AP026602.1	Enterococcus faecium	88683	linear	complete (other INSDC)	linear	TERM	0	0.0	1608.0	LC495616.1	hashimoto2023_pELF_family
+NZ_AP026568.1	Enterococcus faecium	82303	linear	complete (other INSDC)	linear	TERM	0	0.0	1614.0	AP022343.1	hashimoto2023_pELF_family
+NZ_LR135332.1	Enterococcus faecium	133389	linear	complete (other INSDC)	circular_or_unresolved		0	0.0	0.0		hashimoto2023_pELF_family
+NZ_AP022343.1	Enterococcus faecium	108102	linear	complete (other INSDC)	linear	TERM	0	0.0	1804.0	AP022343.1	hashimoto2023_pELF_family
+NZ_CP038997.1	Enterococcus faecium	123020	linear	complete (NZ_CP)	linear	TERM	0	0.0	1753.0	AP022343.1	hashimoto2023_pELF_family
+NZ_LR135256.1	Enterococcus faecium	155151	linear	complete (other INSDC)	linear	TERM	0	0.0	1597.0	AP022343.1	hashimoto2023_pELF_family

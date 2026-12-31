@@ -1,0 +1,9 @@
+accession	replicon	host	published_topology	evidence_class	evidence	reference_doi	source_set
+NZ_CP059785.1	BA17124 plasmid (pBA17124_P1)	Enterococcus faecium BA17124	linear	lab	Reported as a linear vanA plasmid from sequence; linear topology of the plasmid of this isolate subsequently proved by S1-PFGE (identical mobility with and without S1 nuclease)	10.1093/jac/dkaf082	bakthavatchalam2022+cinthi2025
+NZ_CP072588.1	VB976 plasmid (pVB976_P2)	Enterococcus faecium VB976	linear	lab	Reported as a linear vanA plasmid from sequence; linear topology of the plasmid of this isolate subsequently proved by S1-PFGE	10.1093/jac/dkaf082	bakthavatchalam2022+cinthi2025
+NZ_CP059807.1	BP5067 plasmid	Enterococcus faecium BP5067	linear	seq	Reported as linear from assembly: pELF1-like backbone, terminal palindrome at the right end	10.1016/j.jgar.2022.03.013	bakthavatchalam2022
+NZ_CP072722.1	unnamed plasmid	Enterococcus faecium	linear	seq	Reported as linear from assembly: pELF1-like backbone	10.1016/j.jgar.2022.03.013	bakthavatchalam2022
+NZ_CP072733.1	unnamed plasmid	Enterococcus faecium	linear	seq	Reported as linear from assembly: pELF1-like backbone	10.1016/j.jgar.2022.03.013	bakthavatchalam2022
+NZ_CP059757.1	unnamed plasmid	Enterococcus faecium	linear	seq	Reported as linear from assembly: pELF1-like backbone	10.1016/j.jgar.2022.03.013	bakthavatchalam2022
+NZ_CP072712.1	unnamed plasmid	Enterococcus faecium	linear	seq	Reported as linear from assembly: pELF1-like backbone	10.1016/j.jgar.2022.03.013	bakthavatchalam2022
+PP566944.1	pEfa2048	Enterococcus faecalis 2048	linear	lab	Linear topology proved by S1-PFGE: electrophoretic mobility identical with and without S1 nuclease treatment, size concordant with the assembly	10.1093/jac/dkaf082	cinthi2025

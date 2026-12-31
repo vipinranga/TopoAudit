@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topoaudit"
+version = "1.0.0"
+description = "Sequence-based detection of linear replicon topology in bacterial plasmid databases"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vipin Ranga" }]
+keywords = ["plasmid", "linear plasmid", "replicon topology", "telomere", "genomics"]
+dependencies = [
+    "numpy>=1.24",
+    "pyrodigal>=3.7",
+]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2.0", "matplotlib>=3.7"]
+dev = ["pytest>=8", "pandas>=2.0", "matplotlib>=3.7"]
+
+[project.scripts]
+topoaudit = "topoaudit.scan:main"
+
+[project.urls]
+Repository = "https://github.com/vipinranga/TopoAudit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error"]

@@ -1,0 +1,8 @@
+accession	organism	length	topology	rectype	call	detectors	tir_len	terminal_protein_bits	terminus_homology_bits	terminus_homology_match	published_set
+NZ_CP072588.1	Enterococcus faecium	123647	circular	complete (NZ_CP)	linear	TERM	0	0.0	1735.0	AP022343.1	bakthavatchalam2022_india_vanA_linear
+NZ_CP072712.1	Enterococcus faecium	17300	circular	complete (NZ_CP)	circular_or_unresolved		0	0.0	0.0		bakthavatchalam2022_india_vanA_linear
+NZ_CP072733.1	Enterococcus faecium	99040	circular	complete (NZ_CP)	linear	TERM	0	0.0	1770.0	AP022343.1	bakthavatchalam2022_india_vanA_linear
+NZ_CP072722.1	Enterococcus faecium	99040	circular	complete (NZ_CP)	linear	TERM	0	0.0	1770.0	AP022343.1	bakthavatchalam2022_india_vanA_linear
+NZ_CP059757.1	Enterococcus faecium	74076	circular	complete (NZ_CP)	circular_or_unresolved		0	0.0	0.0		bakthavatchalam2022_india_vanA_linear
+NZ_CP059807.1	Enterococcus faecium	122126	circular	complete (NZ_CP)	linear	TERM	0	0.0	1326.0	LC495616.1	bakthavatchalam2022_india_vanA_linear
+NZ_CP059785.1	Enterococcus faecium	130516	circular	complete (NZ_CP)	linear	TERM	0	0.0	1584.0	AP022343.1	bakthavatchalam2022_india_vanA_linear

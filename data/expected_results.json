@@ -1,0 +1,53 @@
+{
+ "source": "Values as reported in the manuscript and its Table 1 and Tables S1-S5.",
+ "ground_truth": {
+  "n_replicons": 46,
+  "n_linear": 24,
+  "n_circular": 22,
+  "heldout_sensitivity": 0.875,
+  "heldout_specificity": 1.0,
+  "loo_sensitivity": 0.7916666666666666,
+  "loo_specificity": 1.0
+ },
+ "published_sets": {
+  "pELF_family_called_linear": 14,
+  "pELF_family_total": 18,
+  "bakthavatchalam_called_linear": 5,
+  "bakthavatchalam_total": 7,
+  "pEfa2048_call": "circular_or_unresolved"
+ },
+ "refseq": {
+  "records_scanned": 130988,
+  "complete_records": 75253,
+  "complete_circular_asserted": 66202,
+  "complete_circular_asserted_scoring_linear": 1207,
+  "complete_linear_asserted": 9051,
+  "complete_linear_asserted_scoring_linear": 1387,
+  "candidates": 59
+ },
+ "plsdb": {
+  "records_scanned": 70863,
+  "circular_asserted": 65087,
+  "circular_asserted_scoring_linear": 1366,
+  "linear_asserted": 5776,
+  "linear_asserted_scoring_linear": 968,
+  "candidates": 52
+ },
+ "candidates": {
+  "union": 64,
+  "shared_between_databases": 47,
+  "carrying_acquired_resistance": 13,
+  "amrfinder_hits": 116
+ },
+ "rotation_control": {
+  "records": 66202,
+  "tir_deposited": 1157,
+  "tir_rotated": 336,
+  "terminal_protein_deposited": 37,
+  "terminal_protein_rotated": 25,
+  "terminus_homology_deposited": 27,
+  "terminus_homology_rotated": 0,
+  "any_detector_deposited": 1207,
+  "any_detector_rotated": 361
+ }
+}

@@ -1,0 +1,47 @@
+accession	replicon	host	taxon	truth	split	length	tir_len	terminal_protein_bits	telomere_resolvase_bits	terminus_homology_bits	terminus_homology_match
+LC495616.1	pELF1	Enterococcus faecium AA708	Firmicutes	linear	train	143316	0	0.0	0.0	0.0	
+AP022343.1	pELF2	Enterococcus faecium KUHS13	Firmicutes	linear	heldout	108102	0	0.0	0.0	1776.0	LC495616.1
+NC_000957.1	lp5	Borreliella burgdorferi B31	Spirochaetes	linear	heldout	5228	0	0.0	0.0	1702.0	NC_000955.2
+NC_001849.2	lp17	Borreliella burgdorferi B31	Spirochaetes	linear	heldout	16821	0	0.0	0.0	1675.0	NC_000956.1
+NC_000955.2	lp21	Borreliella burgdorferi B31	Spirochaetes	linear	train	18777	0	0.0	0.0	1764.0	NC_001854.1
+NC_001850.1	lp25	Borreliella burgdorferi B31	Spirochaetes	linear	train	24177	0	0.0	0.0	0.0	
+NC_001851.2	lp28-1	Borreliella burgdorferi B31	Spirochaetes	linear	train	28155	0	0.0	0.0	0.0	
+NC_001852.1	lp28-2	Borreliella burgdorferi B31	Spirochaetes	linear	heldout	29766	0	0.0	0.0	0.0	
+NC_001853.1	lp28-3	Borreliella burgdorferi B31	Spirochaetes	linear	heldout	28601	0	0.0	0.0	1687.0	NC_000956.1
+NC_001854.1	lp28-4	Borreliella burgdorferi B31	Spirochaetes	linear	train	27323	0	0.0	0.0	1764.0	NC_000955.2
+NC_001855.1	lp36	Borreliella burgdorferi B31	Spirochaetes	linear	train	36849	0	0.0	0.0	1706.0	NC_001854.1
+NC_001856.1	lp38	Borreliella burgdorferi B31	Spirochaetes	linear	train	38829	0	0.0	0.0	0.0	
+NC_001857.2	lp54	Borreliella burgdorferi B31	Spirochaetes	linear	train	53657	0	0.0	0.0	0.0	
+NC_000956.1	lp56	Borreliella burgdorferi B31	Spirochaetes	linear	train	52971	0	0.0	0.0	790.0	NC_001855.1
+NC_003903.1	SCP1	Streptomyces coelicolor A3(2)	Actinobacteria	linear	train	356023	20000	0.0	0.0	0.0	
+NC_004933.1	SLP2	Streptomyces lividans 1326	Actinobacteria	linear	heldout	50410	163	324.0	0.0	0.0	
+NC_004808.2	pSLA2-L	Streptomyces rochei 7434AN4	Actinobacteria	linear	heldout	210614	1992	0.0	0.0	0.0	
+NC_001738.1	pSCL	Streptomyces clavuligerus	Actinobacteria	linear	train	11696	894	0.0	0.0	0.0	
+NC_021080.1	pFiD188	Rhodococcoides fascians D188	Actinobacteria	linear	train	198917	32	204.0	0.0	0.0	
+NC_007491.1	pREL1	Rhodococcus erythropolis PR4	Actinobacteria	linear	train	271577	0	460.0	0.0	0.0	
+NC_005073.1	pBD2	Rhodococcus erythropolis BD2	Actinobacteria	linear	heldout	210205	0	382.0	0.0	0.0	
+NC_008269.1	pRHL1	Rhodococcus jostii RHA1	Actinobacteria	linear	train	1123075	171	0.0	0.0	765.0	NC_008270.1
+NC_008270.1	pRHL2	Rhodococcus jostii RHA1	Actinobacteria	linear	train	442536	0	459.0	0.0	765.0	NC_008269.1
+NC_004963.1	pCLP	Mycobacterium celatum	Actinobacteria	linear	train	22688	21	0.0	0.0	0.0	
+NC_001904.1	cp9	Borreliella burgdorferi B31	Spirochaetes	circular	heldout	9386	0	0.0	0.0	0.0	
+NC_001903.1	cp26	Borreliella burgdorferi B31	Spirochaetes	circular	heldout	26498	0	0.0	875.0	0.0	
+NC_000948.1	cp32-1	Borreliella burgdorferi B31	Spirochaetes	circular	heldout	30750	0	0.0	0.0	0.0	
+NC_000949.1	cp32-3	Borreliella burgdorferi B31	Spirochaetes	circular	train	30223	0	0.0	0.0	0.0	
+NC_000950.1	cp32-4	Borreliella burgdorferi B31	Spirochaetes	circular	train	30299	0	0.0	0.0	0.0	
+NC_000951.1	cp32-6	Borreliella burgdorferi B31	Spirochaetes	circular	train	29838	0	0.0	0.0	0.0	
+NC_000952.1	cp32-7	Borreliella burgdorferi B31	Spirochaetes	circular	train	30800	0	0.0	0.0	0.0	
+NC_000953.1	cp32-8	Borreliella burgdorferi B31	Spirochaetes	circular	train	30885	0	0.0	0.0	0.0	
+NC_000954.1	cp32-9	Borreliella burgdorferi B31	Spirochaetes	circular	train	30651	0	0.0	0.0	0.0	
+NC_003904.1	SCP2	Streptomyces coelicolor A3(2)	Actinobacteria	circular	train	31317	0	0.0	0.0	0.0	
+NC_008792.1	pSG5	Streptomyces ghanaensis	Actinobacteria	circular	heldout	12207	0	0.0	0.0	0.0	
+NC_001387.1	pIJ101	Streptomyces lividans	Actinobacteria	circular	train	8830	0	0.0	0.0	0.0	
+NC_006362.1	pNF1	Nocardia farcinica IFM 10152	Actinobacteria	circular	heldout	184026	0	0.0	0.0	0.0	
+NC_006363.1	pNF2	Nocardia farcinica IFM 10152	Actinobacteria	circular	train	87093	0	0.0	0.0	0.0	
+NC_006827.2	pCF10	Enterococcus faecalis	Firmicutes	circular	train	67673	0	0.0	0.0	0.0	
+NC_008445.1	pRE25	Enterococcus faecalis RE25	Firmicutes	circular	heldout	50237	0	0.0	0.0	0.0	
+NC_004669.1	pTEF1	Enterococcus faecalis V583	Firmicutes	circular	train	66320	0	0.0	0.0	0.0	
+NC_004671.1	pTEF2	Enterococcus faecalis V583	Firmicutes	circular	train	57660	0	0.0	0.0	0.0	
+NC_004670.1	pTEF3	Enterococcus faecalis V583	Firmicutes	circular	train	17963	0	0.0	0.0	0.0	
+NC_002136.1	pIP501	Streptococcus agalactiae	Firmicutes	circular	heldout	5842	0	0.0	0.0	0.0	
+NC_002134.1	R100	Shigella flexneri 2b	Proteobacteria	circular	heldout	94281	0	0.0	0.0	0.0	
+BN000925.1	RK2/RP4	Escherichia coli	Proteobacteria	circular	train	60096	0	0.0	0.0	0.0	
