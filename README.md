@@ -130,9 +130,7 @@ tests/              the unit test suite
 environment.yml     conda environment with pinned tool versions
 ```
 
-Nothing produced by the analysis is kept in this repository: no sequences, no
-scan tables, no supplementary tables and no figure images. Everything a run
-makes is written under `results/`, and the figure scripts write their PNG and
+Everything a run makes is written under `results/`, and the figure scripts write their PNG and
 PDF into `figures/`. What ships is the code, the curated ground truth with the
 evidence and reference behind every entry, the fixed split, the detector
 values for the ground-truth replicons, the published calls used for the
