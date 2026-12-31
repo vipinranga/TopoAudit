@@ -5,10 +5,6 @@ databases, and assessment of the antimicrobial resistance genes carried by
 replicons that are deposited as circular (or without a topology assertion) but
 score as linear.
 
-This repository holds the complete analysis code for the study *"Linear
-vancomycin and oxazolidinone resistance plasmids of Enterococcus faecium are
-recorded as circular in public databases"* (manuscript submitted).
-
 The Python package is `topoaudit` and the command-line program is `topoaudit`.
 Both were called `linplas` in earlier drafts; only the name changed.
 
