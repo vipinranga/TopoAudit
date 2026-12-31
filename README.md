@@ -6,7 +6,6 @@ replicons that are deposited as circular (or without a topology assertion) but
 score as linear.
 
 The Python package is `topoaudit` and the command-line program is `topoaudit`.
-Both were called `linplas` in earlier drafts; only the name changed.
 
 ## What the method does
 
