@@ -68,9 +68,9 @@ python scripts/verify_data.py
 topoaudit --version
 ```
 
-`scripts/verify_data.py` reruns the calling rule over every table shipped here —
-the ground truth, the split, the evaluation and Tables S1–S5 — and needs no
-downloads and no external programs.
+`scripts/verify_data.py` reruns the calling rule over the curated tables shipped
+here, and over Tables S1–S5 once a run has built them. It needs no downloads and
+no external programs.
 
 ## Repository layout
 
@@ -448,20 +448,27 @@ script names any file that is missing rather than failing part way through.
 
 ### The whole thing in one command
 
-Sections 5 to 10, after the ground-truth evaluation of sections 1 and 2 has
-built the marker database and the terminal-segment library:
+Sections 5 to 10, after sections 1 and 2 have built the marker database and the
+terminal-segment library:
 
 ```bash
+amrfinder -u
 bash scripts/download_databases.sh db
-bash scripts/run_full_analysis.sh db results
+mkdir -p results
+nohup bash scripts/run_full_analysis.sh db results > results/progress.log 2>&1 &
+tail -f results/progress.log
 ```
 
-The second script ends by running `scripts/check_against_paper.py`, so the last
-thing it prints is how the run compares with the published values.
+The analysis runs in the background, and Ctrl + C stops only the log display.
+It ends by running `scripts/check_against_paper.py`, so the end of the log shows
+how the run compares with the published values.
 
 On four cores this is the better part of a day, most of it gene prediction in
-the two scans. The script stops at the first error and can be restarted from
-the step that failed.
+the two scans. The script stops at the first error. Running it again starts from
+the beginning; to continue from a failed step, run the remaining commands from
+sections 5 to 10 individually. BLAST warnings about "ungapped Karlin-Altschul
+parameters" come from record ends made up entirely of N and can be ignored.
+
 ## Determinism
 
 The train / held-out split uses a fixed seed (`SEED = 20261222`, in
